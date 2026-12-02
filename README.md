@@ -1,4 +1,5 @@
 # FindIT
+<<<<<<< HEAD
 
 FindIT is a campus lost-and-found app built with Flutter.
 
@@ -27,3 +28,6 @@ flutter build apk --release
 
 The release APK is written to
 `build/app/outputs/flutter-apk/app-release.apk`.
+=======
+A lost and found app
+>>>>>>> 157b6a393da053bb33d26cfce213f8f397cf9038
